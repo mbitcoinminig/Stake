@@ -1,0 +1,2 @@
+# Stake
+Gaming Slots
